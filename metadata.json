@@ -1,0 +1,6 @@
+{
+  "name": "ATTENDX",
+  "description": "Production-ready 3D Smart Attendance Management System for schools, colleges, and universities with role-based dashboards, PostgreSQL persistence, analytics, reports, and QR attendance.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
